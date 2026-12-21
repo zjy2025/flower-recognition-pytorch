@@ -1,7 +1,21 @@
-平台：GitHub / Gitee / GitLab（三选一，由本人上传后填写）
-项目地址：https://github.com/<你的用户名>/flower-classification-pytorch
-仓库可见性：公开（或已向评阅教师授权访问）
+平台：GitHub
+项目地址：https://github.com/zjy2025/flower-recognition-pytorch
+仓库可见性：公开
+默认分支：main
+提交历史：已保留（首次提交 d742bda，含完整源码与证据材料）
 
-说明：请将上面两行替换为你的真实仓库地址与可见性。
-源代码必须上传到开源平台，不能只提交压缩包中的代码。
-仓库需保留完整提交历史，不接受仅上传一个 ZIP 或只有最终版本代码的仓库。
+仓库目录：
+  src/                       训练/评估/推理/Web/数据准备全部源码
+  frontend/                  前端页面（HTML/CSS/JS）
+  models/best_model.pth      最终模型权重（43MB）
+  models/*.json              评估指标、混淆矩阵、错误案例、模型配置
+  runs/                      E1/E2/E3 三组 TensorBoard 日志
+  docs/figures/              训练曲线、混淆矩阵、前端截图等 6 张图
+  report/项目设计报告.docx    Word 项目设计报告
+  video/                     演示视频（MP4，5分25秒）与说明
+  dataset/samples/           10 张样例图（每类 2 张）
+  dataset/dataset_manifest.csv  数据划分清单（2667 张）
+  README.md / requirements.txt / Dockerfile   运行说明与依赖
+
+说明：完整源代码已上传至上述公开仓库，可在线访问与克隆；
+原始数据图片（141MB）因体积较大未入库，可按 README 从公开数据源重建。
