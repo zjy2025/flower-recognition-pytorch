@@ -1,0 +1,216 @@
+{
+  "correct": [
+    {
+      "file": "dataset\\test\\daisy\\daisy_07.jpg",
+      "true": "daisy",
+      "pred": "daisy",
+      "correct": true,
+      "confidence": 0.974,
+      "top3": [
+        [
+          "daisy",
+          0.974
+        ],
+        [
+          "dandelion",
+          0.0094
+        ],
+        [
+          "sunflowers",
+          0.0085
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_114.jpg",
+      "true": "daisy",
+      "pred": "daisy",
+      "correct": true,
+      "confidence": 0.9675,
+      "top3": [
+        [
+          "daisy",
+          0.9675
+        ],
+        [
+          "tulips",
+          0.0126
+        ],
+        [
+          "roses",
+          0.0116
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_116.jpg",
+      "true": "daisy",
+      "pred": "daisy",
+      "correct": true,
+      "confidence": 0.9668,
+      "top3": [
+        [
+          "daisy",
+          0.9668
+        ],
+        [
+          "roses",
+          0.0095
+        ],
+        [
+          "dandelion",
+          0.0093
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_119.jpg",
+      "true": "daisy",
+      "pred": "daisy",
+      "correct": true,
+      "confidence": 0.9727,
+      "top3": [
+        [
+          "daisy",
+          0.9727
+        ],
+        [
+          "sunflowers",
+          0.0094
+        ],
+        [
+          "dandelion",
+          0.0069
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_120.jpg",
+      "true": "daisy",
+      "pred": "daisy",
+      "correct": true,
+      "confidence": 0.9775,
+      "top3": [
+        [
+          "daisy",
+          0.9775
+        ],
+        [
+          "sunflowers",
+          0.0103
+        ],
+        [
+          "roses",
+          0.0062
+        ]
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "file": "dataset\\test\\daisy\\daisy_131.jpg",
+      "true": "daisy",
+      "pred": "sunflowers",
+      "correct": false,
+      "confidence": 0.7378,
+      "top3": [
+        [
+          "sunflowers",
+          0.7378
+        ],
+        [
+          "daisy",
+          0.2164
+        ],
+        [
+          "dandelion",
+          0.0269
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_299.jpg",
+      "true": "daisy",
+      "pred": "tulips",
+      "correct": false,
+      "confidence": 0.4819,
+      "top3": [
+        [
+          "tulips",
+          0.4819
+        ],
+        [
+          "daisy",
+          0.2903
+        ],
+        [
+          "roses",
+          0.1453
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\daisy\\daisy_336.jpg",
+      "true": "daisy",
+      "pred": "tulips",
+      "correct": false,
+      "confidence": 0.3136,
+      "top3": [
+        [
+          "tulips",
+          0.3136
+        ],
+        [
+          "dandelion",
+          0.2549
+        ],
+        [
+          "daisy",
+          0.2082
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\roses\\roses_199.jpg",
+      "true": "roses",
+      "pred": "tulips",
+      "correct": false,
+      "confidence": 0.859,
+      "top3": [
+        [
+          "tulips",
+          0.859
+        ],
+        [
+          "roses",
+          0.0588
+        ],
+        [
+          "daisy",
+          0.0381
+        ]
+      ]
+    },
+    {
+      "file": "dataset\\test\\roses\\roses_33.jpg",
+      "true": "roses",
+      "pred": "tulips",
+      "correct": false,
+      "confidence": 0.7298,
+      "top3": [
+        [
+          "tulips",
+          0.7298
+        ],
+        [
+          "roses",
+          0.1669
+        ],
+        [
+          "daisy",
+          0.0485
+        ]
+      ]
+    }
+  ]
+}

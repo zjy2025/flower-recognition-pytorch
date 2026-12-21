@@ -1,0 +1,40 @@
+========================================
+深度学习案例项目 - 提交前自查清单
+项目：花卉识别系统（基于 PyTorch）
+========================================
+
+【已完成（本项目真实生成）】
+[x] 真实数据来源、授权说明、划分清单（dataset/dataset_manifest.csv，2667 张去重图片）
+[x] 至少 10 张样例图（dataset/samples/，每类 2 张共 10 张）
+[x] best_model.pth（models/，43MB，可加载、已现场推理验证）
+[x] 模型结构/参数/加载方法说明（src/model.py + 报告第 5 节 + model_config.json）
+[x] TensorBoard 完整 runs/ 日志（E1/E2/E3 三组）
+[x] Loss/Accuracy/LR 曲线（TensorBoard 现场可看 + docs/figures/training_curves.png）
+[x] 独立测试集指标（Top-1 97.76%，Macro-F1 97.43%，models/eval_results.json）
+[x] 混淆矩阵（models/eval_results.json + docs/figures/confusion_matrix.png）
+[x] 5 个正确 + 5 个错误案例（models/case_studies.json）
+[x] 前端页面 + 后端接口（src/app.py + frontend/，已上传图片真实推理成功）
+[x] 前端运行截图（docs/figures/frontend.png）
+[x] Word 项目设计报告（report/项目设计报告.docx，13 章、18 表、6 图）
+[x] README.md 运行说明（与报告第 10 节一致）
+[x] requirements.txt 依赖清单
+[x] 完整代码（src/：train/evaluate/predict/model/dataset/app + 辅助脚本）
+[x] 演示视频（video/班级_花卉识别系统_演示.mp4，5分25秒，含真实 TensorBoard 与前端推理画面 + 中文配音）
+
+【需本人完成】
+[ ] 上传源码到 GitHub / Gitee / GitLab，保留完整提交历史
+[ ] 填写 source_repository.txt（平台、地址、可见性）
+[ ] 替换报告封面与 README 中的占位信息（班级/姓名/学号/源码链接）
+[ ] 如课程要求真人出镜/本人配音，在上述视频基础上补录本人声音或画面
+[ ] 若用网盘提交视频，填写 video/演示视频链接.txt 的链接与提取码
+[ ] 压缩包命名为 班级_项目名称.zip 后提交
+
+【答辩准备】
+[ ] 现场打开开源平台确认源码链接有效
+[ ] 按报告运行说明启动前端
+[ ] 准备 3 张未参与训练的验证图片
+[ ] 现场打开 TensorBoard 展示 Loss 曲线
+[ ] 能解释数据划分、模型选择、评价指标与错误案例
+[ ] 能说明 AI 工具使用范围（报告第 13 节已说明）
+
+截止时间：2027 年 1 月 3 日 23:59

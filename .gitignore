@@ -1,0 +1,32 @@
+# ===== 原始数据与中间下载（体积大，不入库） =====
+_data/
+
+# ===== 训练/验证/测试图片（141MB，可按 README 从公开数据源重建） =====
+dataset/train/
+dataset/val/
+dataset/test/
+
+# ===== Python 缓存与虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 录屏/转码临时文件 =====
+video/_raw/
+video/_audio/
+video/_slides/
+video/_seg_*.mp4
+video/_concat.txt
+video/_check_*.png
+video/_audio_check.wav
+video/_tts_test.mp3
+
+# ===== 编辑器与系统文件 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

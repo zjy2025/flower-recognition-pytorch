@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>花卉识别系统 - 深度学习案例</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🌸 花卉识别系统</h1>
+    <p>基于 PyTorch ResNet18 迁移学习 · 五类花卉图像分类</p>
+    <div id="model-status" class="status">模型状态：加载中…</div>
+  </header>
+
+  <main>
+    <section class="panel upload-panel">
+      <h2>图片上传与预览</h2>
+      <div id="dropzone" class="dropzone">
+        <p>点击或拖拽图片到此处</p>
+        <input type="file" id="file-input" accept="image/*" hidden>
+      </div>
+      <div id="preview-wrap" class="preview-wrap" hidden>
+        <img id="preview" src="" alt="预览">
+        <p id="file-info"></p>
+      </div>
+      <button id="predict-btn" class="btn primary" disabled>开始识别</button>
+      <button id="reset-btn" class="btn">重新选择</button>
+    </section>
+
+    <section class="panel result-panel">
+      <h2>预测结果</h2>
+      <div id="loading" class="hint" hidden>模型推理中…</div>
+      <div id="result" hidden>
+        <div class="prediction">
+          <span class="label">预测类别</span>
+          <span id="pred-class" class="value big"></span>
+        </div>
+        <div class="metric"><span class="label">置信度</span><span id="confidence" class="value"></span></div>
+        <div class="metric"><span class="label">推理耗时</span><span id="latency" class="value"></span></div>
+        <div class="metric"><span class="label">模型</span><span id="model-name" class="value"></span></div>
+        <h3>Top-3 预测</h3>
+        <div id="top3" class="top3"></div>
+      </div>
+      <div id="error" class="error" hidden></div>
+      <div id="placeholder" class="hint">上传图片后点击"开始识别"查看结果</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>类别：雏菊 daisy · 蒲公英 dandelion · 玫瑰 roses · 向日葵 sunflowers · 郁金香 tulips</p>
+  </footer>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

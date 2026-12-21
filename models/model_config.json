@@ -1,0 +1,25 @@
+{
+  "model_name": "resnet18",
+  "classes": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ],
+  "img_size": 224,
+  "norm_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "norm_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "pretrained": true,
+  "freeze_backbone": false,
+  "params": 11179077,
+  "best_epoch": 12
+}
