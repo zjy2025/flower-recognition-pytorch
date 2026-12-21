@@ -67,7 +67,7 @@ def build_markdown():
 
 学号：________________________
 
-源码链接：https://github.com/&lt;你的用户名&gt;/flower-classification-pytorch（待本人上传后填写）
+源码链接：https://github.com/zjy2025/flower-recognition-pytorch
 
 提交日期：2027 年 1 月
 
@@ -464,7 +464,7 @@ python src/app.py
 | torchvision 模型 | https://pytorch.org/vision/stable/models.html |
 | TensorBoard | https://www.tensorflow.org/tensorboard |
 | Flask 文档 | https://flask.palletsprojects.com/ |
-| 本项目 GitHub | 待本人上传后填写 |
+| 本项目 GitHub | https://github.com/zjy2025/flower-recognition-pytorch |
 
 表 18  最终提交自查表
 
