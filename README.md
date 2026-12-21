@@ -12,8 +12,8 @@
 
 ## 开源平台项目链接
 
-> 待本人上传 GitHub / Gitee / GitLab 后填写（见 source_repository.txt）。
-> 链接：https://github.com/<你的用户名>/flower-classification-pytorch
+**GitHub 仓库（公开，可在线访问与克隆）：**
+https://github.com/zjy2025/flower-recognition-pytorch
 
 ## 环境安装
 
